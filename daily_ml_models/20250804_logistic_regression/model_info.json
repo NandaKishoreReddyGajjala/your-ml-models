@@ -3,14 +3,14 @@
   "module": "sklearn.linear_model._logistic",
   "class": "LogisticRegression",
   "params": {
-    "C": 3.6481930191454994,
-    "max_iter": 453,
+    "C": 5.0071663015094146,
+    "max_iter": 797,
     "random_state": 42
   },
   "task": "classification",
   "performance": {
-    "train_score": 0.9601029601029601,
-    "val_score": 0.9435897435897436
+    "train_score": 0.7409560723514211,
+    "val_score": 0.6958762886597938
   },
   "date_created": "20250804"
 }

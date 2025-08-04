@@ -6,20 +6,20 @@
 - **Task Type**: Classification
 
 ## Dataset
-**Dataset**: Synthetic classification dataset\n**Samples**: 972\n**Features**: 6
+**Dataset**: Synthetic classification dataset\n**Samples**: 1936\n**Features**: 20
 
 ## Model Parameters
 ```json
 {
-  "C": 3.6481930191454994,
-  "max_iter": 453,
+  "C": 5.0071663015094146,
+  "max_iter": 797,
   "random_state": 42
 }
 ```
 
 ## Performance Metrics
-- **Training Accuracy**: 0.9601
-- **Validation Accuracy**: 0.9436
+- **Training Accuracy**: 0.7410
+- **Validation Accuracy**: 0.6959
 
 ## Usage
 ```python
