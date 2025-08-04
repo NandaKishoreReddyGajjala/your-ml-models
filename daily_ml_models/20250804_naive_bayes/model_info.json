@@ -1,0 +1,12 @@
+{
+  "model_name": "naive_bayes",
+  "module": "sklearn.naive_bayes",
+  "class": "GaussianNB",
+  "params": {},
+  "task": "classification",
+  "performance": {
+    "train_score": 0.971830985915493,
+    "val_score": 1.0
+  },
+  "date_created": "20250804"
+}
