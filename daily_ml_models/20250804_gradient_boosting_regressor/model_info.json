@@ -1,0 +1,17 @@
+{
+  "model_name": "gradient_boosting_regressor",
+  "module": "sklearn.ensemble._gb",
+  "class": "GradientBoostingRegressor",
+  "params": {
+    "n_estimators": 145,
+    "learning_rate": 0.17764259817799816,
+    "max_depth": 8,
+    "random_state": 42
+  },
+  "task": "regression",
+  "performance": {
+    "train_score": 0.999999857916558,
+    "val_score": 0.8882879153977287
+  },
+  "date_created": "20250804"
+}
