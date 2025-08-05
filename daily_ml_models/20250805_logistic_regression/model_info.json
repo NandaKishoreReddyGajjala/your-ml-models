@@ -1,0 +1,16 @@
+{
+  "model_name": "logistic_regression",
+  "module": "sklearn.linear_model._logistic",
+  "class": "LogisticRegression",
+  "params": {
+    "C": 0.5553679469137347,
+    "max_iter": 883,
+    "random_state": 42
+  },
+  "task": "classification",
+  "performance": {
+    "train_score": 0.9666666666666667,
+    "val_score": 1.0
+  },
+  "date_created": "20250805"
+}
